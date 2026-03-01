@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parents Corner | Curious Cubs World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .parents-info {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 40px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            line-height: 1.8;
+            border-left: 10px solid var(--accent-pink);
+        }
+
+        .parents-info h2 {
+            font-size: 2rem;
+            color: var(--accent-pink);
+            margin-bottom: 20px;
+        }
+
+        .parents-info h3 {
+            font-size: 1.5rem;
+            color: var(--secondary-blue);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .parents-info ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .parents-info li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-paw"></i>
+                <span>Curious</span> Cubs
+            </a>
+            <div class="burger" id="burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="songs.html">Kids Songs</a></li>
+                <li><a href="learning.html">Learning</a></li>
+                <li><a href="activities.html">Fun Activities</a></li>
+                <li><a href="parents.html" class="active">Parents Corner</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-color: var(--text-dark);">
+        <div class="container">
+            <h1 style="color: white; text-shadow: none;">Parents Corner 👨‍👩‍👧‍👦</h1>
+            <p style="color: #ccc;">Information for parents about our educational values and guiding safe screen time.
+            </p>
+        </div>
+    </header>
+
+    <main class="container" style="max-width: 900px;">
+        <div class="parents-info">
+            <h2>Our Educational Benefits</h2>
+            <p>
+                Welcome to the Curious Cubs Family! We believe that early childhood education should be as engaging and
+                fun as it is informative.
+                Our content is specifically designed by early learning experts to stimulate cognitive development,
+                enhance motor skills, and build a strong foundation for lifelong learning.
+            </p>
+            <p>Through our songs and activities, children develop essential skills such as:</p>
+            <ul>
+                <li><strong>Language & Literacy:</strong> Expanded vocabulary through catchy songs and clear
+                    pronunciation.</li>
+                <li><strong>Numeracy:</strong> Recognizing numbers and understanding counting concepts.</li>
+                <li><strong>Cognitive Skills:</strong> Shape recognition, color identification, and logical thinking.
+                </li>
+                <li><strong>Social-Emotional Learning:</strong> Identifying emotions and understanding empathy through
+                    diverse characters.</li>
+            </ul>
+
+            <h3 style="color: #64b5f6;">A Note on Safe Screen Time</h3>
+            <p>
+                We understand that managing screen time can be challenging. According to pedagogical best practices, we
+                recommend that children aged 2-5 spend no more than 1 hour per day of high-quality programming.
+            </p>
+            <p>
+                Our goal is to make every minute count. We also provide offline resources, such as our free downloadable
+                worksheets and coloring pages, to encourage hands-on, off-screen learning that reinforces the concepts
+                introduced in our engaging videos.
+            </p>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 60px;">
+            <p style="font-size: 1.2rem; margin-bottom: 20px; font-weight: bold;">Have questions or feedback? We'd love
+                to hear from you!</p>
+            <a href="mailto:hello@curiouscubsworld.com" class="btn btn-pink"><i class="fa-regular fa-envelope"></i>
+                Contact Us</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p class="footer-text">© 2026 Curious Cubs World. Made with ❤️ for happy kids learning.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('burger').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('show');
+        });
+    </script>
+</body>
+
+</html>

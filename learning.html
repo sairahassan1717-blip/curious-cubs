@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning 101 | Curious Cubs World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .learning-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .learning-card:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-hover);
+            cursor: pointer;
+        }
+
+        .number-card {
+            background-color: var(--primary-yellow);
+            color: var(--text-dark);
+        }
+
+        .color-card {
+            background-color: var(--accent-pink);
+            color: white;
+        }
+
+        .shape-card {
+            background-color: var(--secondary-blue);
+            color: var(--text-dark);
+        }
+
+        .animal-card {
+            background-color: #06d6a0;
+            color: white;
+        }
+
+        .learning-card h3 {
+            font-size: 3rem;
+            margin: 10px 0;
+            color: inherit;
+        }
+
+        .learning-card p {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        /* Shape specifics */
+        .shape-icon {
+            width: 60px;
+            height: 60px;
+            margin: 10px auto;
+            background-color: var(--text-dark);
+        }
+
+        .shape-circle {
+            border-radius: 50%;
+        }
+
+        .shape-square {
+            border-radius: 10px;
+        }
+
+        .shape-triangle {
+            width: 0;
+            height: 0;
+            background-color: transparent;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+            border-bottom: 60px solid var(--text-dark);
+        }
+
+        .shape-star {
+            color: var(--text-dark);
+            font-size: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-paw"></i>
+                <span>Curious</span> Cubs
+            </a>
+            <div class="burger" id="burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="songs.html">Kids Songs</a></li>
+                <li><a href="learning.html" class="active">Learning</a></li>
+                <li><a href="activities.html">Fun Activities</a></li>
+                <li><a href="parents.html">Parents Corner</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-color: var(--primary-yellow);">
+        <div class="container">
+            <h1 style="color: white; text-shadow: 2px 2px 0px rgba(0,0,0,0.1);">Learning is Fun! 📚</h1>
+            <p>Discover numbers, colors, shapes, and awesome animals with colorful interactive cards!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Numbers Section -->
+        <section class="section-padding" id="numbers">
+            <h2 class="section-title text-center" style="color: var(--primary-yellow);">
+                <img src="Baby_bear_teaches_counting_15_128b96fcea.jpeg" alt="Bear Counting"
+                    style="height: 60px; border-radius: 50%; vertical-align: middle; margin-right: 15px;">
+                Numbers 1 to 5
+            </h2>
+            <div class="grid-4">
+                <div class="learning-card number-card">
+                    <h3>1</h3>
+                    <p>One Apple 🍎</p>
+                </div>
+                <div class="learning-card number-card">
+                    <h3>2</h3>
+                    <p>Two Cats 🐈🐈</p>
+                </div>
+                <div class="learning-card number-card">
+                    <h3>3</h3>
+                    <p>Three Dogs 🐕🐕🐕</p>
+                </div>
+                <div class="learning-card number-card">
+                    <h3>4</h3>
+                    <p>Four Stars ⭐⭐⭐⭐</p>
+                </div>
+                <div class="learning-card number-card">
+                    <h3>5</h3>
+                    <p>Five Fish 🐟🐟🐟🐟🐟</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Colors Section -->
+        <section class="section-padding bg-light" id="colors">
+            <h2 class="section-title text-center" style="color: var(--accent-pink);">Beautiful Colors</h2>
+            <div class="grid-4">
+                <div class="learning-card color-card" style="background-color: #ff0000;">
+                    <h3>🟥</h3>
+                    <p>Red Apple</p>
+                </div>
+                <div class="learning-card color-card" style="background-color: #0000ff;">
+                    <h3>🟦</h3>
+                    <p>Blue Sky</p>
+                </div>
+                <div class="learning-card color-card" style="background-color: #ffff00; color: var(--text-dark);">
+                    <h3>🟨</h3>
+                    <p>Yellow Sun</p>
+                </div>
+                <div class="learning-card color-card" style="background-color: #008000;">
+                    <h3>🟩</h3>
+                    <p>Green Leaf</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shapes Section -->
+        <section class="section-padding" id="shapes">
+            <h2 class="section-title text-center" style="color: #64b5f6;">Fun Shapes</h2>
+            <div class="grid-4">
+                <div class="learning-card shape-card">
+                    <div class="shape-icon shape-circle"></div>
+                    <p>Circle</p>
+                </div>
+                <div class="learning-card shape-card">
+                    <div class="shape-icon shape-square"></div>
+                    <p>Square</p>
+                </div>
+                <div class="learning-card shape-card">
+                    <div class="shape-icon shape-triangle"></div>
+                    <p>Triangle</p>
+                </div>
+                <div class="learning-card shape-card">
+                    <div class="shape-star"><i class="fa-solid fa-star"></i></div>
+                    <p>Star</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animals Section -->
+        <section class="section-padding" id="animals">
+            <h2 class="section-title text-center" style="color: #06d6a0;">Amazing Animals</h2>
+            <div class="grid-4">
+                <div class="learning-card animal-card">
+                    <h3>🦁</h3>
+                    <p>Lion (Roar!)</p>
+                </div>
+                <div class="learning-card animal-card">
+                    <h3>🐘</h3>
+                    <p>Elephant</p>
+                </div>
+                <div class="learning-card animal-card" style="padding: 10px;">
+                    <video autoplay loop muted playsinline
+                        style="width: 100%; border-radius: 10px; margin-bottom: 5px;">
+                        <source src="Hailuo_Video_“Tall giraffe dancing gently w_482195178202521606 (2).mp4"
+                            type="video/mp4">
+                    </video>
+                    <p style="margin: 0; font-size: 1.1rem; font-weight: bold;">Dancing Giraffe</p>
+                </div>
+                <div class="learning-card animal-card">
+                    <h3>🐶</h3>
+                    <p>Dog (Woof!)</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p class="footer-text">© 2026 Curious Cubs World. Made with ❤️ for happy kids learning.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('burger').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('show');
+        });
+    </script>
+</body>
+
+</html>

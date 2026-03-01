@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Songs | Curious Cubs World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-paw"></i>
+                <span>Curious</span> Cubs
+            </a>
+            <div class="burger" id="burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="songs.html" class="active">Kids Songs</a></li>
+                <li><a href="learning.html">Learning</a></li>
+                <li><a href="activities.html">Fun Activities</a></li>
+                <li><a href="parents.html">Parents Corner</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Sing & Dance! 🎶</h1>
+            <p>Welcome to our musical world! Let's sing along with our favorite counting and animal songs.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Counting Songs Section -->
+        <section class="section-padding">
+            <h2 class="section-title">Counting Songs 🔢</h2>
+            <div class="grid-2">
+                <div class="video-frame">
+                    <div class="video-container">
+                        <!-- Local Counting Song Video -->
+                        <video width="100%" height="100%" controls style="object-fit: cover; border-radius: 20px;">
+                            <source src="kling_20260223_Text_to_Video__Cheerful__3191_0.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; justify-content: center;">
+                    <h3 style="font-size: 2rem; color: var(--accent-pink); margin-bottom: 15px;">One, Two, Three...</h3>
+                    <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 20px;">
+                        Learn numbers the fun way! Our counting songs make learning math simple and exciting for kids.
+                        Sing along and count your fingers with the Curious Cubs!
+                    </p>
+                    <div>
+                        <a href="learning.html" class="btn btn-pink">Learn Numbers</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: none; border-top: 3px dashed var(--secondary-blue); margin: 20px 0;">
+
+        <!-- Animal Songs Section -->
+        <section class="section-padding">
+            <h2 class="section-title">Animal Songs 🐼</h2>
+            <div class="grid-2">
+                <div style="display: flex; flex-direction: column; justify-content: center; order: 2;">
+                    <h3 style="font-size: 2rem; color: var(--accent-pink); margin-bottom: 15px;">Roar & Meow!</h3>
+                    <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 20px;">
+                        Join the animal party! Sing about elephants, giraffes, lions, and cute little puppies.
+                        Can you make the sounds of all our animal friends?
+                    </p>
+                    <div>
+                        <a href="learning.html" class="btn">Explore Animals</a>
+                    </div>
+                </div>
+                <div class="video-frame" style="order: 1;"><!-- Swap order on desktop -->
+                    <div class="video-container">
+                        <!-- Local Animal Party Video -->
+                        <video width="100%" height="100%" controls style="object-fit: cover; border-radius: 20px;">
+                            <source src="animal party.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p class="footer-text">© 2026 Curious Cubs World. Made with ❤️ for happy kids learning.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('burger').addEventListener('click', function () {
+            document.getElementById('nav-links').classList.toggle('show');
+        });
+
+        // Handle responsive ordering
+        if (window.innerWidth <= 768) {
+            const animalTexts = document.querySelector('.grid-2 > div[style*="order: 2"]');
+            const animalVideo = document.querySelector('.grid-2 > div[style*="order: 1"]');
+            if (animalTexts && animalVideo) {
+                animalTexts.style.order = '1';
+                animalVideo.style.order = '2';
+            }
+        }
+    </script>
+</body>
+
+</html>
